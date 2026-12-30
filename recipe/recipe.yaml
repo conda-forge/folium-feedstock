@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.0"
+  version: "1.1.0"
 
 package:
   name: folium
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/folium/folium-${{ version }}.tar.gz
-  sha256: f890429a3a3fd83e27f77edcb6839ec4e6ca03d774cfc1221b5fb979f0add287
+  sha256: 96eb067e4236d09956b88221d233e6d60579119a3cf4cc362b696dda08e04d28
 
 build:
   number: 0
